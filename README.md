@@ -54,7 +54,7 @@ Tour Aventura Cajón del Maipo;Aventura;Cajón del Maipo;8;55000
 
 1. Cloná el repositorio:
    ```
-   git clone https://github.com/<tu-usuario>/llanquihue-tour.git
+   git clone https://github.com/VicenteCastroIb/llanquihue-tour.git
    ```
 2. Abrí el proyecto en **IntelliJ IDEA**.
 3. Verificá que el archivo `tiposTour.txt` se encuentre en `src/main/resources/`.
@@ -69,5 +69,5 @@ Al ejecutar, el programa:
    - **Largo**: más de 6 horas.
 
 ## Autor
-
+Vicente Castro
 Proyecto desarrollado como actividad formativa de la asignatura Fundamentos de la Programación, DUOC UC.
