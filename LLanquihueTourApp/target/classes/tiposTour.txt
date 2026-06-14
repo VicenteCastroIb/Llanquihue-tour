@@ -1,0 +1,6 @@
+Tour Centro Histórico;Cultural;Centro;2;25000
+Tour Aventura Cajón del Maipo;Aventura;Cajón del Maipo;8;55000
+Tour Viñedos Valle de Colchagua;Gastronómico;Valle de Colchagua;10;75000
+Tour Costero Pichilemu;Playa;Pichilemu;3;40000
+Tour Nocturno Bellavista;Vida Nocturna;Bellavista;4;30000
+Tour Trekking Cerro San Cristóbal;Naturaleza;Providencia;6;35000
